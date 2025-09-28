@@ -1,0 +1,156 @@
+{
+    "elementStyling": {
+      "global": {
+        "background": {
+          "appBackground": "#E9F1EE", 
+          "cardBackgroundDefault": "#D9EAF2",
+          "highlightBackground": "#CFEDE3"
+        },
+        "textColors": {
+          "primary": "#000000",
+          "secondary": "#4D4D4D",
+          "muted": "#8A8A8A",
+          "accent": "#37C78A",
+          "warning": "#FF6B6B"
+        },
+        "borderRadius": {
+          "card": "20px",
+          "button": "50%",
+          "input": "12px"
+        },
+        "shadows": {
+          "cardShadow": "0px 4px 12px rgba(0,0,0,0.1)",
+          "buttonShadow": "0px 2px 6px rgba(0,0,0,0.08)"
+        }
+      },
+  
+      "cards": {
+        "container": {
+          "background": "linear-gradient(180deg, #EAF6FA 0%, #D9EAF2 100%)",
+          "border": "1px solid #E0E0E0",
+          "shadow": "0px 4px 12px rgba(0,0,0,0.1)",
+          "borderRadius": "20px"
+        },
+        "icons": {
+          "fill": "#000000",
+          "background": "#FFFFFF",
+          "border": "none"
+        },
+        "doNot": [
+          "Do not apply gradients meant for cards on icons",
+          "Do not use accent green (#37C78A) as background for text blocks"
+        ]
+      },
+  
+      "buttons": {
+        "primary": {
+          "background": "#CFEDE3",
+          "text": "#000000",
+          "icon": "#37C78A",
+          "hover": {
+            "background": "#B8E5D6"
+          },
+          "active": {
+            "background": "#A0DCC8"
+          },
+          "disabled": {
+            "background": "#E0E0E0",
+            "text": "#9A9A9A"
+          }
+        },
+        "secondary": {
+          "background": "#D9EAF2",
+          "text": "#000000",
+          "hover": {
+            "background": "#C5DFE9"
+          }
+        },
+        "iconButtons": {
+          "send": { "background": "#CFEDE3", "icon": "#37C78A" },
+          "receive": { "background": "#D9EAF2", "icon": "#2E7DFF" },
+          "add": { "background": "#E9E5FF", "icon": "#6A4CFF" }
+        }
+      },
+  
+      "charts": {
+        "barChart": {
+          "barBackground": "#CFEDE3",
+          "barActive": "#37C78A",
+          "barText": "#000000",
+          "axisText": "#4D4D4D",
+          "highlightedBar": {
+            "background": "#CFEDE3",
+            "overlayPattern": "diagonal-stripes-black-30%"
+          }
+        },
+        "comparisonChart": {
+          "barFill": "#D9EAF2",
+          "barHighlight": "#37C78A",
+          "labelText": "#000000"
+        }
+      },
+  
+      "transactions": {
+        "listBackground": "#FFFFFF",
+        "listBorder": "#E0E0E0",
+        "iconBackgrounds": {
+          "car": "#CFEDE3",
+          "meal": "#E9E5FF",
+          "game": "#D9EAF2"
+        },
+        "iconColors": {
+          "car": "#37C78A",
+          "meal": "#6A4CFF",
+          "game": "#2E7DFF"
+        },
+        "text": {
+          "title": "#000000",
+          "subtitle": "#8A8A8A",
+          "amount": "#000000",
+          "amountPositive": "#37C78A",
+          "amountNegative": "#FF6B6B"
+        }
+      },
+  
+      "headers": {
+        "mainTitle": {
+          "fontSize": "24px",
+          "color": "#000000",
+          "weight": "600"
+        },
+        "subTitle": {
+          "fontSize": "16px",
+          "color": "#4D4D4D",
+          "weight": "400"
+        }
+      },
+  
+      "inputs": {
+        "default": {
+          "background": "#FFFFFF",
+          "border": "1px solid #E0E0E0",
+          "borderRadius": "12px",
+          "text": "#000000"
+        },
+        "focus": {
+          "border": "1px solid #37C78A",
+          "shadow": "0px 0px 4px rgba(55,199,138,0.4)"
+        }
+      }
+    },
+  
+    "componentStates": {
+      "buttons": {
+        "default": { "opacity": 1 },
+        "hover": { "opacity": 0.9, "shadow": "0px 2px 6px rgba(0,0,0,0.12)" },
+        "active": { "transform": "scale(0.97)" },
+        "disabled": { "opacity": 0.5 }
+      },
+      "cards": {
+        "default": { "shadow": "0px 4px 12px rgba(0,0,0,0.1)" },
+        "hover": { "shadow": "0px 6px 16px rgba(0,0,0,0.15)" },
+        "active": { "shadow": "inset 0px 2px 6px rgba(0,0,0,0.15)" }
+      }
+    }
+  }
+  
